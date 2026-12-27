@@ -1,0 +1,9 @@
+Package: groupf
+Title: Functions for Working with LUAS GTFS Data
+Version: 0.1.0
+Authors@R: person("GroupF", role = c("aut", "cre"))
+Description: Provides functions to download, load, and work with LUAS General Transit Feed Specification data.
+License: GPL-3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2
